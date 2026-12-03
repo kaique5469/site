@@ -1,5 +1,95 @@
 [
   {
+    "id": "2026-12-03-dolar-a-r-491-a-hora-de-dolarizar-ou-de-realizar-lucros",
+    "slug": "2026-12-03-dolar-a-r-491-a-hora-de-dolarizar-ou-de-realizar-lucros",
+    "title": "Dólar a R$ 4,91: A hora de dolarizar ou de realizar lucros?",
+    "category": "Investimentos",
+    "summary": "Com a moeda americana no menor nível em dois anos, investidores enfrentam o dilema de aumentar a exposição global ou apostar na volta da alta. Analisamos o cenário de queda de 10,5% no ano.",
+    "readTime": "4",
+    "tags": [
+      "dólar",
+      "diversificação",
+      "mercado global"
+    ],
+    "date": "2026-12-03",
+    "breaking": false
+  },
+  {
+    "id": "2026-12-03-selic-a-1425-como-navegar-no-ciclo-de-cortes",
+    "slug": "2026-12-03-selic-a-1425-como-navegar-no-ciclo-de-cortes",
+    "title": "Selic a 14,25%: Como navegar no ciclo de cortes",
+    "category": "Renda Fixa",
+    "summary": "Com a taxa básica de juros iniciando sua trajetória de queda, a estratégia de 'pós-fixado' pode perder a atratividade. Saiba onde travar as taxas atuais.",
+    "readTime": "5",
+    "tags": [
+      "selic",
+      "renda fixa",
+      "tesouro direto"
+    ],
+    "date": "2026-12-03",
+    "breaking": false
+  },
+  {
+    "id": "2026-12-03-ibovespa-a-176k-o-risco-eleitoral-vs-a-oportunidade",
+    "slug": "2026-12-03-ibovespa-a-176k-o-risco-eleitoral-vs-a-oportunidade",
+    "title": "Ibovespa a 176k: O risco eleitoral vs. a oportunidade",
+    "category": "Renda Variável",
+    "summary": "Apesar dos patamares elevados, a volatilidade de maio e o ano eleitoral exigem seletividade. Entenda quais setores podem resistir ao ruído político.",
+    "readTime": "6",
+    "tags": [
+      "ibovespa",
+      "ações",
+      "ano eleitoral"
+    ],
+    "date": "2026-12-03",
+    "breaking": false
+  },
+  {
+    "id": "2026-12-03-inflacao-invisivel-protegendo-seu-poder-de-compra",
+    "slug": "2026-12-03-inflacao-invisivel-protegendo-seu-poder-de-compra",
+    "title": "Inflação invisível: Protegendo seu poder de compra",
+    "category": "Saúde Financeira",
+    "summary": "Com o IPCA-15 sob vigilância, a inflação do dia a dia pode corroer seu patrimônio sem que você perceba. Aprenda a ajustar seu orçamento real.",
+    "readTime": "4",
+    "tags": [
+      "inflação",
+      "planejamento",
+      "educação financeira"
+    ],
+    "date": "2026-12-03",
+    "breaking": false
+  },
+  {
+    "id": "2026-12-03-bitcoin-e-a-volatilidade-global-ainda-e-porto-seguro",
+    "slug": "2026-12-03-bitcoin-e-a-volatilidade-global-ainda-e-porto-seguro",
+    "title": "Bitcoin e a volatilidade global: Ainda é porto seguro?",
+    "category": "Criptomoedas",
+    "summary": "As criptomoedas acompanham a oscilação dos mercados globais. Analisamos se o Bitcoin ainda serve como hedge ou se tornou apenas mais um ativo de risco.",
+    "readTime": "5",
+    "tags": [
+      "bitcoin",
+      "criptomoedas",
+      "blockchain"
+    ],
+    "date": "2026-12-03",
+    "breaking": false
+  },
+  {
+    "id": "2026-12-03-o-guia-rapido-para-diversificar-em-2026",
+    "slug": "2026-12-03-o-guia-rapido-para-diversificar-em-2026",
+    "title": "O guia rápido para diversificar em 2026",
+    "category": "Investimentos",
+    "summary": "Como equilibrar Renda Fixa, Variável e Cripto em um cenário de Selic em queda e dólar baixo. Um modelo prático para diferentes perfis.",
+    "readTime": "5",
+    "tags": [
+      "estratégia",
+      "carteira",
+      "diversificação"
+    ],
+    "date": "2026-12-03",
+    "breaking": false
+  },
+  {
     "id": "2026-10-19-ibovespa-perto-de-176-mil-pontos-o-que-esperar-com-eleicao-e-juros-em-",
     "slug": "2026-10-19-ibovespa-perto-de-176-mil-pontos-o-que-esperar-com-eleicao-e-juros-em-",
     "title": "Ibovespa perto de 176 mil pontos: o que esperar com eleição e juros em queda",
@@ -777,96 +867,6 @@
       "dividendos"
     ],
     "date": "2026-10-06",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-05-ibovespa-sob-pressao-eleicao-e-juros-altos-definem-rumo-do-mercado",
-    "slug": "2026-10-05-ibovespa-sob-pressao-eleicao-e-juros-altos-definem-rumo-do-mercado",
-    "title": "Ibovespa sob pressão: eleição e juros altos definem rumo do mercado",
-    "category": "Investimentos",
-    "summary": "Entenda como a combinação de ano eleitoral e Selic elevada afeta o Ibovespa e quais setores podem se destacar nos próximos meses.",
-    "readTime": "5",
-    "tags": [
-      "Ibovespa",
-      "eleição 2026",
-      "Selic"
-    ],
-    "date": "2026-10-05",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-05-selic-em-queda-como-aproveitar-o-ciclo-de-corte-nos-titulos-publicos",
-    "slug": "2026-10-05-selic-em-queda-como-aproveitar-o-ciclo-de-corte-nos-titulos-publicos",
-    "title": "Selic em queda: como aproveitar o ciclo de corte nos títulos públicos",
-    "category": "Renda Fixa",
-    "summary": "Aprenda a posicionar sua carteira de renda fixa diante da redução esperada da Selic e quais papéis oferecem melhor relação risco‑retorno.",
-    "readTime": "6",
-    "tags": [
-      "Selic",
-      "LTN",
-      "debêntures incentivadas"
-    ],
-    "date": "2026-10-05",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-05-setores-defensivos-ganham-espaco-no-ano-eleitoral",
-    "slug": "2026-10-05-setores-defensivos-ganham-espaco-no-ano-eleitoral",
-    "title": "Setores defensivos ganham espaço no ano eleitoral",
-    "category": "Renda Variável",
-    "summary": "Descubra quais setores tendem a outperforme em períodos de alta incerteza política e como montar uma carteira equilibrada para 2026.",
-    "readTime": "5",
-    "tags": [
-      "setores defensivos",
-      "ano eleitoral",
-      "ETF"
-    ],
-    "date": "2026-10-05",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-05-saude-financeira-como-proteger-seu-orcamento-com-juros-altos",
-    "slug": "2026-10-05-saude-financeira-como-proteger-seu-orcamento-com-juros-altos",
-    "title": "Saúde financeira: como proteger seu orçamento com juros altos",
-    "category": "Saúde Financeira",
-    "summary": "Stratégias práticas para reduzir dívidas, aumentar reserva de emergência e aproveitar os altos rendimentos das aplicações conservadoras.",
-    "readTime": "4",
-    "tags": [
-      "orçamento",
-      "reserva de emergência",
-      "CDB"
-    ],
-    "date": "2026-10-05",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-05-bitcoin-em-sintonia-com-a-volatilidade-global-o-que-esperar-nos-proxim",
-    "slug": "2026-10-05-bitcoin-em-sintonia-com-a-volatilidade-global-o-que-esperar-nos-proxim",
-    "title": "Bitcoin em sintonia com a volatilidade global: o que esperar nos próximos meses",
-    "category": "Criptomoedas",
-    "summary": "Entenda a correlação entre o Bitcoin, o risco‑on/off dos mercados tradicionais e como alocar uma pequena parcela da carteira sem comprometer a saúde financeira.",
-    "readTime": "5",
-    "tags": [
-      "Bitcoin",
-      "volatilidade",
-      "dollar-cost averaging"
-    ],
-    "date": "2026-10-05",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-05-dividendos-em-alta-acoes-que-pagam-bem-apesar-da-selic-elevada",
-    "slug": "2026-10-05-dividendos-em-alta-acoes-que-pagam-bem-apesar-da-selic-elevada",
-    "title": "Dividendos em alta: ações que pagam bem apesar da Selic elevada",
-    "category": "Investimentos",
-    "summary": "Saiba identificar empresas com política de dividendos sustentável e como usar esses proventos para melhorar o retorno total da carteira em ambiente de juros altos.",
-    "readTime": "5",
-    "tags": [
-      "dividendos",
-      "yield",
-      "ação"
-    ],
-    "date": "2026-10-05",
     "breaking": false
   }
 ]
