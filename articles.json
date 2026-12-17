@@ -1,5 +1,95 @@
 [
   {
+    "id": "2026-12-17-dolar-a-r-491-a-hora-de-dolarizar-ou-de-aproveitar-a-queda",
+    "slug": "2026-12-17-dolar-a-r-491-a-hora-de-dolarizar-ou-de-aproveitar-a-queda",
+    "title": "Dólar a R$ 4,91: A hora de dolarizar ou de aproveitar a queda?",
+    "category": "Investimentos",
+    "summary": "Com a moeda americana no menor nível em dois anos, investidores questionam se é o momento de montar posição ou aguardar. Analisamos o impacto do cenário macro na sua carteira.",
+    "readTime": "4",
+    "tags": [
+      "dolar",
+      "diversificação",
+      "câmbio"
+    ],
+    "date": "2026-12-17",
+    "breaking": false
+  },
+  {
+    "id": "2026-12-17-selic-a-1425-como-navegar-no-ciclo-de-cortes",
+    "slug": "2026-12-17-selic-a-1425-como-navegar-no-ciclo-de-cortes",
+    "title": "Selic a 14,25%: Como navegar no ciclo de cortes",
+    "category": "Renda Fixa",
+    "summary": "O ciclo de queda da taxa básica de juros começou, mas a Selic ainda está em patamares elevados. Saiba como migrar do pós-fixado para o pré-fixado sem correr riscos desnecessários.",
+    "readTime": "5",
+    "tags": [
+      "selic",
+      "renda-fixa",
+      "tesouro-direto"
+    ],
+    "date": "2026-12-17",
+    "breaking": false
+  },
+  {
+    "id": "2026-12-17-ibovespa-aos-176k-o-medo-das-eleicoes-vs-a-realidade-dos-fundamentos",
+    "slug": "2026-12-17-ibovespa-aos-176k-o-medo-das-eleicoes-vs-a-realidade-dos-fundamentos",
+    "title": "Ibovespa aos 176k: O medo das eleições vs. a realidade dos fundamentos",
+    "category": "Renda Variável",
+    "summary": "A bolsa brasileira oscila sob a sombra do ano eleitoral. Entenda por que a volatilidade atual pode esconder oportunidades em empresas resilientes.",
+    "readTime": "6",
+    "tags": [
+      "ibovespa",
+      "ações",
+      "eleições"
+    ],
+    "date": "2026-12-17",
+    "breaking": false
+  },
+  {
+    "id": "2026-12-17-inflacao-persistente-o-guia-de-sobrevivencia-para-o-seu-bolso",
+    "slug": "2026-12-17-inflacao-persistente-o-guia-de-sobrevivencia-para-o-seu-bolso",
+    "title": "Inflação persistente: O guia de sobrevivência para o seu bolso",
+    "category": "Saúde Financeira",
+    "summary": "Com o IPCA-15 sob vigilância, a inflação continua corroendo o poder de compra. Aprenda a ajustar seu orçamento e proteger seu dinheiro no dia a dia.",
+    "readTime": "4",
+    "tags": [
+      "inflação",
+      "finanças-pessoais",
+      "ipca"
+    ],
+    "date": "2026-12-17",
+    "breaking": false
+  },
+  {
+    "id": "2026-12-17-bitcoin-e-a-volatilidade-global-ainda-faz-sentido-no-portfolio",
+    "slug": "2026-12-17-bitcoin-e-a-volatilidade-global-ainda-faz-sentido-no-portfolio",
+    "title": "Bitcoin e a volatilidade global: Ainda faz sentido no portfólio?",
+    "category": "Criptomoedas",
+    "summary": "As criptomoedas seguem o ritmo instável do mercado global. Analisamos se o Bitcoin ainda cumpre a promessa de 'ouro digital' em tempos de incerteza.",
+    "readTime": "5",
+    "tags": [
+      "bitcoin",
+      "cripto",
+      "volatilidade"
+    ],
+    "date": "2026-12-17",
+    "breaking": false
+  },
+  {
+    "id": "2026-12-17-diversificacao-2026-o-mapa-para-equilibrar-renda-fixa-e-variavel",
+    "slug": "2026-12-17-diversificacao-2026-o-mapa-para-equilibrar-renda-fixa-e-variavel",
+    "title": "Diversificação 2026: O mapa para equilibrar Renda Fixa e Variável",
+    "category": "Investimentos",
+    "summary": "Como montar uma carteira equilibrada diante de juros altos, dólar baixo e incerteza política. Um guia prático de alocação de ativos.",
+    "readTime": "6",
+    "tags": [
+      "carteira",
+      "estratégia",
+      "patrimônio"
+    ],
+    "date": "2026-12-17",
+    "breaking": false
+  },
+  {
     "id": "2026-12-03-dolar-a-r-491-a-hora-de-dolarizar-ou-de-realizar-lucros",
     "slug": "2026-12-03-dolar-a-r-491-a-hora-de-dolarizar-ou-de-realizar-lucros",
     "title": "Dólar a R$ 4,91: A hora de dolarizar ou de realizar lucros?",
@@ -781,90 +871,6 @@
     "tags": [
       "FII",
       "dólar"
-    ],
-    "date": "2026-10-06",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-06-ibovespa-a-beira-de-176-mil-o-que-esperar-nos-proximos-dias",
-    "slug": "2026-10-06-ibovespa-a-beira-de-176-mil-o-que-esperar-nos-proximos-dias",
-    "title": "Ibovespa à beira de 176 mil: o que esperar nos próximos dias",
-    "category": "Investimentos",
-    "summary": "Veja como a volatilidade de maio e o dólar em baixa influenciam o Ibovespa e quais setores podem oferecer oportunidades agora.",
-    "readTime": "5",
-    "tags": [
-      "Ibovespa",
-      "volatilidade"
-    ],
-    "date": "2026-10-06",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-06-selic-em-1425-como-posicionar-sua-renda-fixa-diante-do-ciclo-de-corte",
-    "slug": "2026-10-06-selic-em-1425-como-posicionar-sua-renda-fixa-diante-do-ciclo-de-corte",
-    "title": "Selic em 14,25%: como posicionar sua renda fixa diante do ciclo de corte",
-    "category": "Renda Fixa",
-    "summary": "Aprenda a escolher entre títulos pós-fixados, prefixados e indexados à inflação com a Selic em queda.",
-    "readTime": "5",
-    "tags": [
-      "Selic",
-      "renda fixa"
-    ],
-    "date": "2026-10-06",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-06-setores-que-podem-brilhar-com-dolar-baixo-e-ibovespa-volatil",
-    "slug": "2026-10-06-setores-que-podem-brilhar-com-dolar-baixo-e-ibovespa-volatil",
-    "title": "Setores que podem brilhar com dólar baixo e Ibovespa volátil",
-    "category": "Renda Variável",
-    "summary": "Descubra quais ações têm potencial de outperforme quando o real se fortalece e o índice oscila.",
-    "readTime": "5",
-    "tags": [
-      "dólar baixo",
-      "setores"
-    ],
-    "date": "2026-10-06",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-06-como-organizar-suas-financas-pessoais-em-ano-eleitoral-com-juros-altos",
-    "slug": "2026-10-06-como-organizar-suas-financas-pessoais-em-ano-eleitoral-com-juros-altos",
-    "title": "Como organizar suas finanças pessoais em ano eleitoral com juros altos",
-    "category": "Saúde Financeira",
-    "summary": "Dicas práticas para controlar dívidas, aumentar reserva de emergência e investir com consciência.",
-    "readTime": "5",
-    "tags": [
-      "finanças pessoais",
-      "reserva de emergência"
-    ],
-    "date": "2026-10-06",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-06-bitcoin-e-altcoins-navegando-a-volatilidade-global-em-outubro-de-2026",
-    "slug": "2026-10-06-bitcoin-e-altcoins-navegando-a-volatilidade-global-em-outubro-de-2026",
-    "title": "Bitcoin e altcoins: navegando a volatilidade global em outubro de 2026",
-    "category": "Criptomoedas",
-    "summary": "Entenda os fatores que movem o criptomercado e como alocar com cautela.",
-    "readTime": "5",
-    "tags": [
-      "Bitcoin",
-      "volatilidade global"
-    ],
-    "date": "2026-10-06",
-    "breaking": false
-  },
-  {
-    "id": "2026-10-06-etfs-de-dividendos-alternativa-para-renda-passiva-em-cenario-de-juros-",
-    "slug": "2026-10-06-etfs-de-dividendos-alternativa-para-renda-passiva-em-cenario-de-juros-",
-    "title": "ETFs de dividendos: alternativa para renda passiva em cenário de juros em queda",
-    "category": "Investimentos",
-    "summary": "Saiba como escolher ETFs que pagam dividendos consistentes e se protegem da volatilidade do Ibovespa.",
-    "readTime": "5",
-    "tags": [
-      "ETFs",
-      "dividendos"
     ],
     "date": "2026-10-06",
     "breaking": false
